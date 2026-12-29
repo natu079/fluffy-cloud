@@ -1,0 +1,9 @@
+{
+  "uuid": "fluffy-cloud",
+  "name": "Fluffy Cloud",
+  "description": "A tiny healing cloud in the top bar that gets livelier with CPU load.",
+  "shell-version": ["51"],
+  "settings-schema": "org.gnome.shell.extensions.fluffy-cloud",
+  "version": 1,
+  "url": "https://github.com/natu079/fluffy-cloud"
+}

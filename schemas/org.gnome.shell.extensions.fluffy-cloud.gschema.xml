@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.fluffy-cloud"
+          path="/org/gnome/shell/extensions/fluffy-cloud/">
+    <key name="show-cpu" type="b">
+      <default>false</default>
+      <summary>Show CPU usage</summary>
+      <description>Show the current CPU usage percentage in the top bar.</description>
+    </key>
+    <key name="animation-speed" type="d">
+      <default>1.0</default>
+      <summary>Animation speed</summary>
+      <description>Multiplier for the cloud animation speed.</description>
+      <range min="0.3" max="2.0"/>
+    </key>
+  </schema>
+</schemalist>
